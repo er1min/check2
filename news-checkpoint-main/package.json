@@ -1,0 +1,12 @@
+{
+  "name": "news-checkpoint",
+  "version": "1.0.0",
+  "scripts": {
+    "seed": "node seed.js",
+    "queries": "node queries.js"
+  },
+  "dependencies": {
+    "sequelize": "^6.37.0",
+    "sqlite3": "^5.1.7"
+  }
+}
